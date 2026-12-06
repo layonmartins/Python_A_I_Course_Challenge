@@ -48,7 +48,7 @@ from openai import OpenAI
 
 client_openai = OpenAI(
     base_url="http://localhost:1235/v1",
-    api_key="",
+    api_key="sk-proj-1234567890",
 )
 
 inicio = time.perf_counter()
